@@ -1,0 +1,6 @@
+# Bundle patch for dsh-exam-focus.
+# One Host row provides the `exam-focus` skill through the skill registry
+# (`ctx.skills`). No dependencies, offline install, no build step.
+- insert:
+    - id: exam-focus
+      name: 'dsh-exam-focus'

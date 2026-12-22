@@ -1,0 +1,37 @@
+{
+  "name": "dsh-exam-focus",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness 插件：exam-focus 技能 —— 期末复习考点整理，重点由老师定、AI 不判断重要程度，标出处、没依据不编。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets",
+    "test",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "skill",
+    "exam",
+    "study-notes"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
